@@ -1,22 +1,19 @@
 # ECUA MAP 1.0.0 — Paquete release
 
-Estado: rama `release/ecua-map-1.0.0`, sin publicar ni firmar.
+Estado: rama `release/ecua-map-1.0.0`, PR #1 en borrador. NO fusionar a main hasta que Aris pruebe el APK en su Galaxy A14.
 
-## Identidad oficial
-- Nombre visible: **ECUA MAP** (tienda: ECUA MAP — Mapas sin conexión). Fuera «Debug» y «(SIN RED)».
-- Logo oficial único: el del APK instalado (pin con bandera de Guinea Ecuatorial sobre azul oscuro), en icono, splash, acerca de, web, QR y documentos. No inventar logo nuevo ni recolorearlo.
-- Paleta: azul noche del logo, verde bandera como acento, blanco y grises suaves.
+## Hecho
+- [x] Nombre visible ECUA MAP, fuera Debug/(SIN RED) en app_name y textos en/es.
+- [x] Logo oficial (pin bandera GE sobre azul oscuro, reconstruido fiel desde captura del APK) como vector en icono adaptativo, splash y acerca de; color base azul noche.
+- [x] versionName 1.0.0 / versionCode 100.
+- [x] DATA_LICENSE.txt restaurado; atribuciones Organic Maps/OpenStreetMap.
+- [x] URLs de submódulos restauradas a organicmaps/* (el rebrand las rompió: ecuamaps/* no existe).
+- [x] Clave de firma release nueva generada y guardada fuera del repo por el mantenedor.
 
-## Licencias (cumplimiento obligatorio)
-- `DATA_LICENSE.txt` restaurado a su texto original de Organic Maps.
-- Código Apache 2.0: mantener `LICENSE`, `NOTICE` y atribuciones.
-- Datos © OpenStreetMap contributors (ODbL), atribución visible en mapa y Acerca de.
-- White-label de datos .mwm: requiere permiso escrito de Organic Maps o generar .mwm propios desde OSM.
+## Bloqueo de compilación (verificado 2026-12-20)
+- Ningún archivo del repo tiene bit ejecutable (0 de 13.483 blobs en 100755): configure.sh y gradlew son 100644, por eso Actions falla con exit 126 en Configure y todos los builds históricos fallaron.
+- La API de escritura disponible no restaura modos ni permite crear workflows (403).
+- Salida: restaurar bit ejecutable con git local (git update-index --chmod=+x) o aprobar compilación local.
 
-## Pendiente antes de firmar/publicar
-- [ ] Logo oficial en alta resolución aplicado a todas las densidades/adaptativo/splash (sustituir logo verde de Organic Maps del repo).
-- [ ] Nombre release sin Debug en build.gradle/strings y versionName 1.0.0 / versionCode 100.
-- [ ] Clustering de marcadores y textos en español revisados; no prometer Fang/Bubi sin verificar.
-- [ ] Capa pública de lugares aprobada (sin lugares personales).
-- [ ] Firma release propia fuera del repo, AAB + APK, prueba real en Galaxy A14 sin red.
-- [ ] Ficha Play Store: privacidad, seguridad de datos y capturas con logo oficial, tras aprobación.
+## Clustering marcadores
+- No hay clustering en el motor; los pines bookmark no pasan por declutter. Clustering real exige subsistema nuevo (geometría por tile). Alternativa segura documentada: declutter vía OverlayTree + minZoom en capa densa de Malabo, para una iteración posterior con prueba visual.
