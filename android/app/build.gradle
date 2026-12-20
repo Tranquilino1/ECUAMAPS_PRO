@@ -83,7 +83,7 @@ android {
 
     google {
       dimension 'default'
-      versionName = android.defaultConfig.versionName + '-Google'
+      versionName = '1.0.0'
       buildConfigField 'String', 'SUPPORT_MAIL', '"googleplay@ecuamaps.app"'
       buildConfigField 'String', 'REVIEW_URL', '"market://details?id=app.ecuamaps"'
     }
@@ -91,7 +91,7 @@ android {
     web {
       dimension 'default'
       applicationIdSuffix '.web'
-      versionName = android.defaultConfig.versionName + '-Web'
+      versionName = '1.0.0'
       buildConfigField 'String', 'SUPPORT_MAIL', '"apk@ecuamaps.app"'
     }
 
@@ -153,8 +153,7 @@ android {
 
   buildTypes {
     debug {
-      applicationIdSuffix '.debug'   // Allows to install debug and release builds together
-      versionNameSuffix '-debug'
+      debuggable false
       signingConfig = signingConfigs.debug
 
       if (googleFirebaseServicesEnabled) {
@@ -164,7 +163,7 @@ android {
       }
 
       // Enable jni debug build
-      jniDebuggable true
+      jniDebuggable false
     }
 
     release {
