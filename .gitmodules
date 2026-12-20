@@ -1,14 +1,14 @@
 [submodule "tools/osmctools"]
   path = tools/osmctools
-  url = https://github.com/ecuamaps/osmctools.git
+  url = https://github.com/organicmaps/osmctools.git
   branch = master
 [submodule "tools/kothic"]
   path = tools/kothic
-  url = https://github.com/ecuamaps/kothic.git
+  url = https://github.com/organicmaps/kothic.git
   branch = master
 [submodule "3party/protobuf/protobuf"]
   path = 3party/protobuf/protobuf
-  url = https://github.com/ecuamaps/protobuf.git
+  url = https://github.com/organicmaps/protobuf.git
   branch = master
 [submodule "3party/Vulkan-Headers"]
   path = 3party/Vulkan-Headers
@@ -21,7 +21,7 @@
   ignore = dirty
 [submodule "3party/just_gtfs"]
   path = 3party/just_gtfs
-  url = https://github.com/ecuamaps/just_gtfs.git
+  url = https://github.com/organicmaps/just_gtfs.git
   branch = for-usage-as-submodule
 [submodule "3party/expat"]
   path = 3party/expat
@@ -37,7 +37,7 @@
   branch = main
 [submodule "3party/freetype/freetype"]
   path = 3party/freetype/freetype
-  url = https://github.com/ecuamaps/freetype.git
+  url = https://github.com/organicmaps/freetype.git
   branch = master
 [submodule "3party/googletest"]
   path = 3party/googletest
@@ -89,6 +89,6 @@
   branch = main
 [submodule "tools/python/twine"]
   path = tools/python/twine
-  url = https://github.com/ecuamaps/twine.git
+  url = https://github.com/organicmaps/twine.git
   branch = ecuamaps
 
