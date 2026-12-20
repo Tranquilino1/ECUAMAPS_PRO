@@ -1,9 +1,9 @@
-ECUAMAPS Binary Data License
+Organic Maps Binary Data License
 
-The ECUAMAPS project provides compiled binary data files (Data Files), including but not limited to `.mwm` map files,
+The Organic Maps project provides compiled binary data files (Data Files), including but not limited to `.mwm` map files,
 `packed_polygons.bin` and other `.bin` files, under a separate license from the source code.
 
-ECUAMAPS Data Files contain the processed data from the following sources:
+Organic Maps Data Files contain the processed data from the following sources:
 
 - OpenStreetMap data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF)
   https://www.openstreetmap.org/copyright
@@ -23,7 +23,7 @@ ECUAMAPS Data Files contain the processed data from the following sources:
 - US Census TIGER data by the US Census Bureau
   https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
 
-ECUAMAPS `.mwm` and `packed_polygons.bin` files are Produced Works under the terms of the ODbL license,
+Organic Maps `.mwm` and `packed_polygons.bin` files are Produced Works under the terms of the ODbL license,
 see https://osmfoundation.org/wiki/Licence/Community_Guidelines/Produced_Work_-_Guideline for details.
 
 By redistributing or using Data Files in your applications or services, you agree to the following conditions:
@@ -31,19 +31,19 @@ By redistributing or using Data Files in your applications or services, you agre
 In particular:
 
 1. **Attribution Required**
-   You must clearly and visibly credit ECUAMAPS and OpenStreetMap in your application:
-   - On the map, and in user-visible areas such as the **About screen** and **Main Menu**, show text "Map data © OpenStreetMap and ECUAMAPS"
-   - Include **clickable links** to https://ecuamaps.app and https://openstreetmap.org/copyright for each mention of ECUAMAPS and OpenStreetMap
+   You must clearly and visibly credit Organic Maps and OpenStreetMap in your application:
+   - On the map, and in user-visible areas such as the **About screen** and **Main Menu**, show text "Map data © OpenStreetMap and Organic Maps"
+   - Include **clickable links** to https://organicmaps.app and https://openstreetmap.org/copyright for each mention of Organic Maps and OpenStreetMap
 
 2. **No Redistribution Without Attribution**
    You may not distribute or embed the binary files (e.g., `.mwm` maps or `.bin` files) in your software without providing the above attribution.
 
 3. **No White-Labeling or Branding Removal**
-   Any white-labeling or rebranding use requires **explicit written permission** from the ECUAMAPS team.
-   We are open to collaboration, contact us at legal@ecuamaps.app
+   Any white-labeling or rebranding use requires **explicit written permission** from the Organic Maps team.
+   We are open to collaboration, contact us at legal@organicmaps.app
 
 If you do not agree, do not use or redistribute Data Files.
 
 ---
 
-For questions or custom licensing inquiries please write us at legal@ecuamaps.app
+For questions or custom licensing inquiries please write us at legal@organicmaps.app
