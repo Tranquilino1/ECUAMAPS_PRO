@@ -1,0 +1,1 @@
+{"name": "ecua-map-descargas", "private": true, "scripts": {"build": "node assemble.mjs"}}
